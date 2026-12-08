@@ -1,0 +1,6 @@
+{
+  "name": "Cinescan",
+  "description": "Riconoscitore istantaneo di dialoghi e scene per cinema, serie TV e video basato su analisi spettrale audio e ricerca vettoriale.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
